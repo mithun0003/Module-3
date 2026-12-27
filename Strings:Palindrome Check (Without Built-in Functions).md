@@ -12,9 +12,17 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
-
-Add code here
+```
+string = "google"
+reversed_string = string[::-1]
+if string == reversed_string:
+    print(f'"{string}" is a palindrome.')
+else:
+    print(f'"{string}" is not a palindrome.')
+```
 
 ## Output
+<img width="1682" height="472" alt="image" src="https://github.com/user-attachments/assets/2cf2728a-e865-4ce6-8c3a-4db2e7197f91" />
 
 ## Result
+The code is executed successfully.
