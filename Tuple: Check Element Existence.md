@@ -10,16 +10,15 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-```
-x = ('a', 'b', 'n', 5, 8, 12)
-contains_n = 'n' in x
-contains_8 = 8 in x
-print(f"Does the tuple contain 'n'? {contains_n}")
-print(f"Does the tuple contain 8? {contains_8}")
+Add code here
+```py
+tuplex = input()
+print("n" in tuplex)
+print("8" in tuplex)
 ```
 
 ## Output
-<img width="1685" height="372" alt="image" src="https://github.com/user-attachments/assets/6d0c6fd9-6cf5-4eb2-9421-d4c9cd39498d" />
+![image](https://github.com/user-attachments/assets/4343e5a0-3d81-4091-81b6-dfec31c6a2ca)
 
 ## Result
-The code is executed successfully.
+Thus the program executed successfully.
