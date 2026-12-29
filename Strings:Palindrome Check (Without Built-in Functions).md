@@ -13,16 +13,22 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 ```
-string = "google"
-reversed_string = string[::-1]
-if string == reversed_string:
-    print(f'"{string}" is a palindrome.')
-else:
-    print(f'"{string}" is not a palindrome.')
+def palindrome(a):
+    x1=a[::-1]
+    if a==x1:
+       print("The entered string is palindrome")
+    else:
+        print("The entered string is not palindrome")
+    
+    
+        
+        
+string =input()
+palindrome(string)
 ```
 
 ## Output
-<img width="1682" height="472" alt="image" src="https://github.com/user-attachments/assets/2cf2728a-e865-4ce6-8c3a-4db2e7197f91" />
+![image](https://github.com/user-attachments/assets/a2db7a2a-9ea9-46ff-a33d-3f3cac2b09eb)
 
 ## Result
-The code is executed successfully.
+Thus the program executed successfully.
