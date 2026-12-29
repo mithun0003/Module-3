@@ -18,14 +18,16 @@ To write a Python program that filters out and returns all elements from a list 
 import re
 l1 = []
 items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
-for word in items:
-    if not re.search(r"e", word):
-        l1.append(word)
-print("Words without the letter 'e':", l1)
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+print("Words without 'e':", l1)
+
+
 ```
 ## Output
-<img width="1676" height="387" alt="image" src="https://github.com/user-attachments/assets/2c1ca74b-cbd0-4c7b-a8be-e52c5af901e7" />
+![image](https://github.com/user-attachments/assets/fbe52d43-eb10-4615-bd06-3b1dde3da7d2)
 
 
 ## Result
-The code is executed successfully.
+Thus the program executed successfully.
