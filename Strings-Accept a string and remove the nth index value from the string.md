@@ -16,20 +16,16 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 ```
-def remove(string, n):
-    a = ""
-    for i in range(len(string)):
-        if i != n:
-            a += string[i]
-    return a  
-s = input("Enter a string: ")
-index = int(input("Enter the index of the character to remove:"))
-result = remove(s, index)
-print("String after removing character:", result)
+n=int(input())
+def remove(a):
+    for i in range(0,len(a)):
+        if(i!=n):
+            print(a[i],end='')
 ```
-
 ## Output
-<img width="1690" height="526" alt="image" src="https://github.com/user-attachments/assets/bceed180-9bea-4a0f-b590-d6b872e78cff" />
+![{35B184B6-18D2-4F8B-A764-9A139D4658E5}](https://github.com/user-attachments/assets/b01c70a1-29ce-47a2-93ad-39c470fca9eb)
+
 
 ## Result
-The code is executed successfully.
+Thus the program executed successfully.
+
